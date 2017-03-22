@@ -1,0 +1,1 @@
+I wanted to write my own analytics engine for my website. I have my website server application save all redirects to a Rethinkdb server which I then have a second server manipulate the data to make it easier to use in graphs.
